@@ -1,4 +1,4 @@
-## HPA_One Series  
+# HPA_One Series  
 <img src="./images/HPA_One_Kit.jpg" width=400>
 タカチ MX2-6シリーズのケースに入れることを想定した基板です。  
 mb3ファイルはMinimal Board Editorで見れます。  
