@@ -1,7 +1,7 @@
 # HPA_One Series
 タカチ MX2-6シリーズのケースに入れることを想定した基板です。  
 ※販売している基板とサイズは同等です。  
-![HPA_One_Kit.jpg](./images/HPA_One_Kit.jpg)  
+![HPA_One_Kit.jpg](../HPA_One_Kit.jpg)  
 mb3ファイルはMinimal Board Editorで見れます。  
   
 ## HPA_One_MX2-6_UNIV
