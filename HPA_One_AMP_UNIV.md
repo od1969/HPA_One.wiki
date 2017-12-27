@@ -5,4 +5,4 @@ HPA_One_4boxとの接続用としてロープロファイルピンソケット�
 <img src="./images/HPA_One_cut.jpg" width=400>
 
 ステレオミニジャック(マル信 MJ-8435)を2個、 スリットにHPA_One_VRを取付可能です。
-![HPA_One_AMP_UNIV_con.jpg](./images/HPA_One_AMP_UNIV_con.jpg)
+<img src="./images/HPA_One_AMP_UNIV_con.jpg" width=400>
