@@ -1,7 +1,7 @@
 # HPA_One Series
 タカチ MX2-6シリーズのケースに入れることを想定した基板です。  
 ※販売している基板とサイズは同等です。  
-![HPA_One](https://pbs.twimg.com/media/DSBWz1pV4AACMqX.jpg)  
+![HPA_One_Kit.jpg](https://github.com/od1969/HPA_One/images/HPA_One_Kit.jpg)  
 mb3ファイルはMinimal Board Editorで見れます。  
   
 ## HPA_One_MX2-6_UNIV
@@ -30,4 +30,3 @@ HPA_One_AMP_UNIVと組み合わせタカチ MX2-6-10に収まります。
 ## HPA_One_Panel
 タカチMX2-6シリーズに対応するパネルです。  
 HPA_One_AMP_UNIV、HPA_One ヘッドフォンアンプ基板に対応します。  
-![HPA_One_Panel.PNG](https://github.com/od1969/HPA_One/blob/master/HPA_One_Panel/HPA_One_Panel.PNG)  
