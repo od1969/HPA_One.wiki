@@ -2,7 +2,6 @@
 <img src="./images/HPA_One_Kit.jpg" width=400>  
 
 タカチ MX2-6シリーズのケースに入れることを想定した基板です。  
-mb3ファイルはMinimal Board Editorで見れます。  
 ※配布している基板と公開しているデータは異なりますが基板サイズ、コネクタの位置は同等です。
   
 ## [HPA_One_4box_TOP/BTM](./HPA_One_4box_TOP-BTM)
