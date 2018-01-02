@@ -8,6 +8,9 @@
 単4電池4本を収納可能な電池ボックス基板です。  
 HPA_One_AMP_UNIVと組み合わせタカチ MX2-6-10に収まります。  
   
+## [HPA_One_4box_Support](./HPA_One_4box_Support)
+
+
 ## [HPA_One_AMP_UNIV](./HPA_One_AMP_UNIV)
 ヘッドアンプ用に使えるユニバーサル基板です。  
 基板単体でタカチ MX2-6-5に収まります。  
