@@ -2,7 +2,7 @@
 タカチMX2-6シリーズに対応するパネルです。  
 HPA_One_AMP_UNIV、HPA_One ヘッドフォンアンプ基板に対応します。  
   
-<img src="./images/HPA_One_Panel.PNG" width=400> 
+<img src="../blob/master/HPA_One_Panel/HPA_One_Panel.PNG" width=400>
   
 HPA_One_Panel.svgをレーザーカッターで切り出すことによりパネルとして使用することができます。  
 推奨する板厚は2mmです。  
