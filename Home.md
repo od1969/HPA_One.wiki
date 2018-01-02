@@ -4,12 +4,12 @@
 タカチ MX2-6シリーズのケースに入れることを想定した基板です。  
 ※配布している基板と公開しているデータは異なりますが基板サイズ、コネクタの位置は同等です。
   
+## [HPA_One_4box_Support](./HPA_One_4box_Support)
+電池を搭載する際に必要なサポート材です。  
+  
 ## [HPA_One_4box_TOP/BTM](./HPA_One_4box_TOP-BTM)
 単4電池4本を収納可能な電池ボックス基板です。  
 HPA_One_AMP_UNIVと組み合わせタカチ MX2-6-10に収まります。  
-  
-## [HPA_One_4box_Support](./HPA_One_4box_Support)
-電池を搭載する際に必要なサポート材です。  
 
 ## [HPA_One_AMP_UNIV](./HPA_One_AMP_UNIV)
 ヘッドアンプ用に使えるユニバーサル基板です。  
